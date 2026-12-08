@@ -49,89 +49,369 @@
             <h2 class="doc-section-title">Itinerario provvisorio</h2>
             <!-- Esempio di lista giornaliera. Sostituisci quando pronto. -->
             <ol class="doc-timeline">
-                <li>
-                    <strong>1. Domenica 17 Ottobre</strong> — Partenza <br>MXP-AMS 9:00-11:00 <br>Scalo 10:45 <br>AMS-PKX 21:40
+
+                <!-- Giorno 1: Partenza MXP → PKX con scalo Amsterdam -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">1</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Domenica 17 Ottobre</span>
+                            <span class="timeline-day-tag timeline-day-tag--travel">Volo</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>MXP &rarr; AMS · <em>09:00 - 11:00</em></li>
+                            <li>Scalo ad Amsterdam · <em>10h 45m</em></li>
+                            <li>AMS &rarr; PKX · <em>partenza 21:40</em></li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>2. Lunedì 18 Ottobre</strong> — Arrivo 13:25. 2h trasferimento a casa 15:30.
-                    <br> Esplorazione generica e tempio paradiso + cena pechinese
+
+                <!-- Giorno 2: Arrivo Pechino + prima esplorazione -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">2</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Lunedì 18 Ottobre</span>
+                            <span class="timeline-day-tag">Pechino</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Arrivo PKX · <em>13:25</em></li>
+                            <li>Trasferimento in casa · <em>~2h, check-in 15:30</em></li>
+                            <li>Esplorazione generica + Tempio del Paradiso</li>
+                            <li>Cena pechinese</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>3. Martedì 19 Ottobre</strong> — Mattina Grande Muraglia + lama temple e zona
+
+                <!-- Giorno 3: Pechino nord-est (Muraglia + Lama) -->
+                <li class="timeline-day">
+                    <div class="timeline-day-num">3</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Martedì 19 Ottobre</span>
+                            <span class="timeline-day-tag">Pechino</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Mattina · Grande Muraglia</li>
+                            <li>Lama Temple + zona circostante</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>4. Mercoledì 20 Ottobre</strong> — Piazza Leao Zedong + tempio d'estate e fragrant hills
-                    <br>Partenza 20:40 per Xi'an
+
+                <!-- Giorno 4: Pechino centro + evening train Xi'an -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">4</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Mercoledì 20 Ottobre</span>
+                            <span class="timeline-day-tag">Pechino</span>
+                            <span class="timeline-day-tag timeline-day-tag--travel">Treno notte</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Piazza Tian'anmen (Mao Zedong)</li>
+                            <li>Palazzo d'Estate + Fragrant Hills</li>
+                            <li>Partenza per Xi'an · <em>20:40</em></li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>5. Giovedì 21 Ottobre</strong> — Arrivo 8:30. Lasciare bagagli ecc, poi esercito di terracotta 
-                    <br>Ritorno in hotel per check-in pomeriggio chill, sera pagoda oca. 
+
+                <!-- Giorno 5: Xi'an, arrivo + Terracotta + Pagoda -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">5</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Giovedì 21 Ottobre</span>
+                            <span class="timeline-day-tag">Xi'an</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Arrivo Xi'an · <em>08:30</em></li>
+                            <li>Deposito bagagli</li>
+                            <li>Esercito di Terracotta</li>
+                            <li>Check-in hotel + pomeriggio chill</li>
+                            <li>Sera · Pagoda dell'Oca Selvatica</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>6. Venerdì 22 Ottobre</strong> — Mattina mura + torri ecc in città e sdrogo. 
-                    <br> Partenza nel pomeriggio indicativamente 13:00. <br>Arrivo a Chengdu 17:00
-                    <br>Sera a Chengdu, ponte + rock.
+
+                <!-- Giorno 6: Xi'an mattina + treno Chengdu -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">6</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Venerdì 22 Ottobre</span>
+                            <span class="timeline-day-tag">Xi'an &rarr; Chengdu</span>
+                            <span class="timeline-day-tag timeline-day-tag--travel">Treno</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Mattina · mura antiche + torri + giro in città</li>
+                            <li>Partenza per Chengdu · <em>~13:00</em></li>
+                            <li>Arrivo Chengdu · <em>~17:00</em></li>
+                            <li>Sera · ponte + rock</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>7. Sabato 23 Ottobre</strong> — Mattina panda. 14 circa, partenza per Zhangjiajie.
-                    <br>19:00 Arrivo a Zhangjiajie, serata sdrogo e giro in città.
+
+                <!-- Giorno 7: Panda + treno sera Zhangjiajie -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">7</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Sabato 23 Ottobre</span>
+                            <span class="timeline-day-tag">Chengdu &rarr; Zhangjiajie</span>
+                            <span class="timeline-day-tag timeline-day-tag--travel">Treno</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Mattina · Panda Base</li>
+                            <li>Partenza per Zhangjiajie · <em>~14:00</em></li>
+                            <li>Arrivo Zhangjiajie · <em>19:00</em></li>
+                            <li>Serata · giro in città</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>8. Domenica 24 Ottobre</strong> — Zhangjiajie parco + dalle 12/14 scalinata folle
+
+                <!-- Giorno 8: Zhangjiajie parco + scalinata -->
+                <li class="timeline-day">
+                    <div class="timeline-day-num">8</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Domenica 24 Ottobre</span>
+                            <span class="timeline-day-tag">Zhangjiajie</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Parco nazionale forestale</li>
+                            <li>Dalle 12/14 · scalinata folle</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>9. Lunedì 25 Ottobre</strong> — Zhangjiajie parco 
+
+                <!-- Giorno 9: Zhangjiajie parco pieno -->
+                <li class="timeline-day">
+                    <div class="timeline-day-num">9</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Lunedì 25 Ottobre</span>
+                            <span class="timeline-day-tag">Zhangjiajie</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Parco nazionale forestale (giornata intera)</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>10. Martedì 26 Ottobre</strong> — Partenza Shanghai 7:30 arrivo 16:30-18:00.
-                    <br> Serata sdrogo e giro in centro sul lungoacqua.
+
+                <!-- Giorno 10: Zhangjiajie → Shanghai -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">10</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Martedì 26 Ottobre</span>
+                            <span class="timeline-day-tag">Zhangjiajie &rarr; Shanghai</span>
+                            <span class="timeline-day-tag timeline-day-tag--travel">Treno</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Partenza · <em>07:30</em></li>
+                            <li>Arrivo Shanghai · <em>16:30 - 18:00</em></li>
+                            <li>Serata · giro in centro sul lungoacqua</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>11. Mercoledì 27 Ottobre</strong> — Mattina Yu Garden e zona lì. pomeriggio free o altre cose random
+
+                <!-- Giorno 11: Shanghai Yu Garden -->
+                <li class="timeline-day">
+                    <div class="timeline-day-num">11</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Mercoledì 27 Ottobre</span>
+                            <span class="timeline-day-tag">Shanghai</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Mattina · Yu Garden e zona circostante</li>
+                            <li>Pomeriggio · libero / cose random</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>12. Giovedì 28 Ottobre</strong> — Partenza per Seul 8:50 - 12:00 arrivo 
-                    <br> Giro in città 
+
+                <!-- Giorno 12: Shanghai → Seoul -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">12</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Giovedì 28 Ottobre</span>
+                            <span class="timeline-day-tag">Shanghai &rarr; Seoul</span>
+                            <span class="timeline-day-tag timeline-day-tag--travel">Volo</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Volo · <em>08:50 - 12:00</em></li>
+                            <li>Giro in città</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>13. Venerdì 29 Ottobre</strong> — Seul
+
+                <!-- Giorno 13-14: Seoul -->
+                <li class="timeline-day">
+                    <div class="timeline-day-num">13</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Venerdì 29 Ottobre</span>
+                            <span class="timeline-day-tag">Seoul</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li class="timeline-day-empty">Da pianificare</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>14. Sabato 30 Ottobre</strong> — Seul
+
+                <li class="timeline-day">
+                    <div class="timeline-day-num">14</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Sabato 30 Ottobre</span>
+                            <span class="timeline-day-tag">Seoul</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li class="timeline-day-empty">Da pianificare</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>15. Domenica 31 Ottobre</strong> — Partenza Seul-Milano/Seul-Osaka
+
+                <!-- Giorno 15: Seoul → ? (biforcazione) -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">15</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Domenica 31 Ottobre</span>
+                            <span class="timeline-day-tag timeline-day-tag--travel">Volo</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Opzione A · Seoul &rarr; Milano (fine viaggio)</li>
+                            <li>Opzione B · Seoul &rarr; Osaka (prosegue)</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>16. Lunedì 1 Novembre</strong> — Osaka
+
+                <!-- Giorno 16-19: Osaka -->
+                <li class="timeline-day">
+                    <div class="timeline-day-num">16</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Lunedì 1 Novembre</span>
+                            <span class="timeline-day-tag">Osaka</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li class="timeline-day-empty">Da pianificare</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>17. Martedì 2 Novembre</strong> — Osaka (Kyoto)
+
+                <li class="timeline-day">
+                    <div class="timeline-day-num">17</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Martedì 2 Novembre</span>
+                            <span class="timeline-day-tag">Osaka</span>
+                            <span class="timeline-day-tag">Kyoto</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Giornata a Kyoto</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>18. Mercoledì 4 Novembre</strong> — Osaka
+
+                <li class="timeline-day">
+                    <div class="timeline-day-num">18</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Mercoledì 3 Novembre</span>
+                            <span class="timeline-day-tag">Osaka</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li class="timeline-day-empty">Da pianificare</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>19. Giovedì 5 Novembre</strong> — Osaka
+
+                <li class="timeline-day">
+                    <div class="timeline-day-num">19</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Giovedì 5 Novembre</span>
+                            <span class="timeline-day-tag">Osaka</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li class="timeline-day-empty">Da pianificare</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>20. Venerdì 6 Novembre</strong> — Volo Osaka-Bangkok
+
+                <!-- Giorno 20: Osaka → Bangkok -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">20</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Venerdì 6 Novembre</span>
+                            <span class="timeline-day-tag">Osaka &rarr; Bangkok</span>
+                            <span class="timeline-day-tag timeline-day-tag--travel">Volo</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Volo Osaka &rarr; Bangkok</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>21. Sabato 7 Novembre</strong> — Bangkok
+
+                <!-- Giorno 21-23: Bangkok -->
+                <li class="timeline-day">
+                    <div class="timeline-day-num">21</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Sabato 7 Novembre</span>
+                            <span class="timeline-day-tag">Bangkok</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li class="timeline-day-empty">Da pianificare</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>22. Domenica 8 Novembre</strong> — Bangkok
+
+                <li class="timeline-day">
+                    <div class="timeline-day-num">22</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Domenica 8 Novembre</span>
+                            <span class="timeline-day-tag">Bangkok</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li class="timeline-day-empty">Da pianificare</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>23. Lunedì 9 Novembre</strong> — Bangkok
+
+                <li class="timeline-day">
+                    <div class="timeline-day-num">23</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Lunedì 9 Novembre</span>
+                            <span class="timeline-day-tag">Bangkok</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li class="timeline-day-empty">Da pianificare</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>24. Martedì 10 Novembre</strong> — Ritorno Milano
+
+                <!-- Giorno 24: Ritorno -->
+                <li class="timeline-day timeline-day--travel">
+                    <div class="timeline-day-num">24</div>
+                    <div class="timeline-day-content">
+                        <div class="timeline-day-header">
+                            <span class="timeline-day-date">Martedì 10 Novembre</span>
+                            <span class="timeline-day-tag">Bangkok &rarr; Milano</span>
+                            <span class="timeline-day-tag timeline-day-tag--travel">Volo</span>
+                        </div>
+                        <ul class="timeline-day-events">
+                            <li>Ritorno a Milano</li>
+                        </ul>
+                    </div>
                 </li>
-                <li>
-                    <strong>25. Mercoledì 11 Novembre</strong> —
-                </li>
+
             </ol>
         </section>
 

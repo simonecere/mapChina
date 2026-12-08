@@ -468,6 +468,115 @@ button { font-family: inherit; }
     padding-left: 0;
 }
 
+/* ---------- Timeline giornaliera (itinerario) ------------------
+   Ogni <li.timeline-day> è un blocco con:
+   - badge numerico circolare a sinistra (1, 2, 3...)
+   - header con data + eventuali tag ("Volo", "Treno")
+   - lista eventi del giorno (middot-separated)
+   La modifier .timeline-day--travel evidenzia i giorni di
+   spostamento con il badge colorato accent. --------------------- */
+.timeline-day {
+    display: flex;
+    gap: 14px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--color-border);
+    align-items: flex-start;
+}
+.timeline-day:first-child { padding-top: 6px; }
+.timeline-day:last-child  { border-bottom: none; padding-bottom: 6px; }
+
+.timeline-day-num {
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--color-surface-alt);
+    color: var(--color-text-muted);
+    border: 1px solid var(--color-border);
+    font-weight: 700;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: -0.02em;
+}
+.timeline-day--travel .timeline-day-num {
+    background: var(--color-accent-soft);
+    color: var(--color-accent);
+    border-color: var(--color-accent-soft);
+}
+
+.timeline-day-content {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+.timeline-day-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+}
+.timeline-day-date {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--color-text);
+    letter-spacing: -0.005em;
+}
+.timeline-day-tag {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--color-surface-alt);
+    color: var(--color-text-muted);
+    border: 1px solid var(--color-border);
+    white-space: nowrap;
+}
+.timeline-day-tag--travel {
+    background: rgba(200, 51, 42, 0.08);
+    color: var(--color-accent);
+    border-color: var(--color-accent-soft);
+}
+
+/* Lista eventi del giorno: bullet puntiforme discreto,
+   spezzamento naturale ma leggibile. */
+.timeline-day-events {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    color: var(--color-text);
+    line-height: 1.55;
+}
+.timeline-day-events li {
+    padding: 2px 0 2px 12px;
+    position: relative;
+}
+.timeline-day-events li::before {
+    content: "·";
+    position: absolute;
+    left: 2px;
+    top: 1px;
+    color: var(--color-accent);
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.3;
+}
+.timeline-day-events li em {
+    font-style: normal;
+    color: var(--color-text-muted);
+    font-size: 13px;
+}
+/* Giorno "vuoto" (nessun evento): placeholder discreto */
+.timeline-day-empty {
+    font-size: 13px;
+    color: var(--color-text-muted);
+    font-style: italic;
+}
+
 /* Griglia di card dentro una .doc-section (Voli, Bagagli, Treni…).
    Su mobile auto-fit ripiega naturalmente su 1 colonna. Su desktop
    cappiamo a 2 colonne: con 3+ card affiancate le info interne
